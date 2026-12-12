@@ -1,0 +1,7 @@
+﻿python-docx
+reportlab
+matplotlib
+pandas
+PyYAML
+Faker
+Pillow
