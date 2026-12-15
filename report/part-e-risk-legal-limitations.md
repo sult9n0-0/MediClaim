@@ -20,3 +20,8 @@
 ## 3. Prototype Limitations
 
 Single-VM Ubuntu 24.04 lab (mediserver, 4096 MB RAM on ~7.79 GB host) with local restic repo; lacks enterprise scale, 24x7 monitoring, and vendor support.
+
+## Official Source Links (Accessed 2026-12-15)
+- HIPAA Breach Notification Rule: https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html
+- EU GDPR (Reg. 2016/679): https://eur-lex.europa.eu/eli/reg/2016/679/oj
+- NIST SP 800-61 Rev. 2: https://csrc.nist.gov/pubs/sp/800/61/r2/final

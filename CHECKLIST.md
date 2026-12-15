@@ -185,7 +185,7 @@ Use this as the authoritative progress checklist. Tick an item only after implem
 - [ ] Live demo or recorded 3-minute demo is ready.
 - [ ] One-page contribution statement lists tasks and effort percentages.
 - [ ] Contribution statement is signed by all team members.
-- [ ] References use IEEE or APA style with links and access dates.
+- [x] References use IEEE or APA style with links and access dates.
 - [ ] All reused code, rules, configs, and scripts are cited.
 - [ ] Final demo has been rehearsed and evidence paths verified.
 
@@ -239,6 +239,7 @@ Copy this block for each Atomic test or hardening/recovery validation.
 **Important:** The auditd sudo test is preliminary endpoint telemetry. It is not an Atomic Red Team test, a Wazuh detection, or a validated malicious privilege-escalation test.
 **Reminder:** Keep this checklist honest. Only tick an item after the test/result and its evidence have been checked.
 - [2026-12-15] Snapshot MediClaim-PreChange-20261215-1554 (062505bf-2957-4caf-8ce6-a71ad6b31030) created; mediserver sudo/head auditd tests run and saved under ~/mediclaim-evidence/detection-tests/ (sudo-test-recent.txt, multi-tactic-recent.txt).
+
 
 
 

@@ -1,14 +1,21 @@
-﻿# Part C1 - TOTP Phishing Limitations and FIDO2 / Passkey Comparison
+﻿# Part C1 - TOTP MFA Limitations and FIDO2 / Passkey Comparison
 
-## 1. TOTP Phishing Limitations
-- No origin binding: A 6-digit TOTP code proves possession of the shared secret at a time window, not that the user is talking to the legitimate origin rather than a real-time phishing or reverse-proxy site.
-- Real-time relay / AiTM risk: An attacker relaying credentials and TOTP codes in real time can capture a valid session token immediately.
-- Secret/device exposure risks: Any compromise of seed material, backup sync, or a logged-in endpoint weakens authentication assurance.
+## 1. Why PAM TOTP MFA Was Selected for the MediClaim Prototype
+For the Ubuntu Server prototype (`mediserver`), SSH + PAM TOTP (`libpam-google-authenticator`) provides an immediate, self-contained second authentication factor without requiring external identity provider infrastructure or hardware security keys. Adding a time-based one-time password prevents simple credential-replay attacks using a stolen password alone, directly addressing the single-factor remote-access gap seen in the Change Healthcare incident.
 
-## 2. FIDO2 / Passkeys Comparison
-- Origin-bound cryptography: FIDO2 / WebAuthn signs challenges bound to the exact relying-party origin, preventing cross-site replay on lookalike phishing domains.
-- Asymmetric keys & user verification: Private keys stay on the authenticator (passkey or hardware key) with biometric/PIN user verification rather than transmitting reusable one-time codes.
-- Operational trade-offs: TOTP is simple to configure for basic lab testing (such as PAM TOTP on Linux), whereas FIDO2/passkeys offer stronger phishing resistance and smoother UX at the cost of authenticator/platform compatibility and recovery planning.
+## 2. Phishing and Session-Hijacking Limitations of TOTP
+Although TOTP significantly improves upon password-only authentication, it is **not phishing-resistant**:
+- **Real-Time Adversary-in-the-Middle (AiTM) Phishing:** An attacker operating a reverse-proxy phishing portal can capture both the user password and the 6-digit TOTP code in real time and replay them within the 30-second validity window before the code expires.
+- **Shared-Secret Exposure:** TOTP relies on a symmetric shared secret (seed) stored on both the server (`~/.google_authenticator`) and the user authenticator device. If either endpoint or backup is compromised, future codes can be generated offline.
+- **No Origin Binding:** A 6-digit code entered manually by a user is not cryptographically bound to the legitimate server domain or SSH host key, meaning the user can be tricked into submitting it to an imposter endpoint.
 
-## 3. MediClaim Takeaway
-Strong phishing-resistant MFA (FIDO2/passkeys) helps stop initial credential/MFA capture, while MFA alone does not stop post-authentication lateral movement or privilege abuse without segmentation and endpoint monitoring.
+## 3. Why FIDO2 / WebAuthn Passkeys Are Stronger in Production
+In a production healthcare clearinghouse or claims portal, **FIDO2 / WebAuthn passkeys** (or hardware security keys) provide phishing-resistant MFA:
+- **Cryptographic Origin Binding:** Authentication uses public-key cryptography bound to the exact relying-party origin/domain; a rogue proxy domain cannot replay the assertion.
+- **No Reusable Shared Secret on Server:** The server stores only the public key, eliminating symmetric seed theft risk.
+- **Hardware-Backed User Verification:** Private keys remain inside a TPM, Secure Enclave, or FIDO2 authenticator and require local biometric or PIN verification.
+
+## 4. References
+- National Institute of Standards and Technology (NIST), *SP 800-63B: Digital Identity Guidelines - Authentication and Lifecycle Management*, Sections 5.1.4 and 5.1.9. Available: https://pages.nist.gov/800-63-3/sp800-63b.html (accessed Dec. 15, 2026).
+- Cybersecurity and Infrastructure Security Agency (CISA), *Implementing Phishing-Resistant MFA*, Fact Sheet. Available: https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa (accessed Dec. 15, 2026).
+
