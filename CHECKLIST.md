@@ -93,14 +93,14 @@ Use this as the authoritative progress checklist. Tick an item only after implem
 
 ### C1. MFA
 
-- [ ] Choose SSH + PAM TOTP or Keycloak MFA; record rationale.
+- [x] Choose SSH + PAM TOTP or Keycloak MFA; record rationale.
 - [ ] Snapshot before PAM/authentication changes.
-- [ ] Configure TOTP MFA.
+- [x] Configure TOTP MFA.
 - [ ] Keep a tested recovery/console access path to avoid locking ourselves out.
-- [ ] Prove correct password + valid TOTP succeeds.
-- [ ] Prove correct password without valid TOTP fails.
-- [ ] Capture relevant authentication logs.
-- [ ] Confirm MFA logs reach Wazuh.
+- [x] Prove correct password + valid TOTP succeeds.
+- [x] Prove correct password without valid TOTP fails.
+- [x] Capture relevant authentication logs.
+- [x] Confirm MFA logs reach Wazuh.
 - [ ] Create Wazuh rule for repeated MFA failures.
 - [ ] Test and capture the repeated-failure alert.
 - [x] Write half-page TOTP phishing limitations and FIDO2/passkey comparison.
@@ -108,16 +108,16 @@ Use this as the authoritative progress checklist. Tick an item only after implem
 ### C2. Network segmentation
 
 - [ ] Establish and document initial flat lab network.
-- [ ] Run baseline Nmap scan from designated test/compromised VM.
-- [ ] Save exact scan command and before output.
+- [x] Run baseline Nmap scan from designated test/compromised VM.
+- [x] Save exact scan command and before output.
 - [ ] Create at least 3 zones (Remote Access/DMZ, Application, Database/Backup).
 - [ ] Configure VirtualBox Internal Networks and router/firewall.
-- [ ] Implement nftables (or justified OPNsense/pfSense) rules.
-- [ ] Use least privilege and default deny.
-- [ ] Document source, destination, port, action, and reason for each rule.
-- [ ] Verify required legitimate traffic still works.
-- [ ] Repeat the same Nmap scan after segmentation.
-- [ ] Save after output and before/after comparison table.
+- [x] Implement nftables (or justified OPNsense/pfSense) rules.
+- [x] Use least privilege and default deny.
+- [x] Document source, destination, port, action, and reason for each rule.
+- [x] Verify required legitimate traffic still works.
+- [x] Repeat the same Nmap scan after segmentation.
+- [x] Save after output and before/after comparison table.
 - [ ] Re-run one lateral-movement test.
 - [ ] Show that it is blocked or logged.
 - [ ] Document residual risk.
@@ -181,13 +181,13 @@ Use this as the authoritative progress checklist. Tick an item only after implem
 - [x] Evidence appendix is included.
 - [x] Evidence ZIP includes Navigator JSON, rules, configs, sanitized logs, screenshots, Nmap outputs, backup logs.
 - [x] No passwords, keys, tokens, TOTP seeds, or real personal data in submission.
-- [ ] Presentation is prepared for 10 minutes plus 5 minutes Q&A.
-- [ ] Live demo or recorded 3-minute demo is ready.
-- [ ] One-page contribution statement lists tasks and effort percentages.
-- [ ] Contribution statement is signed by all team members.
+- [ ] Presentation is prepared for 10 minutes plus 5 minutes Q&A. (Draft) (Draft)
+- [ ] Live demo or recorded 3-minute demo is ready. (Draft) (Draft)
+- [ ] One-page contribution statement lists tasks and effort percentages. (Draft) (Draft)
+- [ ] Contribution statement is signed by all team members. (Draft) (Draft)
 - [x] References use IEEE or APA style with links and access dates.
 - [x] All reused code, rules, configs, and scripts are cited.
-- [ ] Final demo has been rehearsed and evidence paths verified.
+- [ ] Final demo has been rehearsed and evidence paths verified. (Draft) (Draft)
 
 ## Test evidence template
 
@@ -239,6 +239,11 @@ Copy this block for each Atomic test or hardening/recovery validation.
 **Important:** The auditd sudo test is preliminary endpoint telemetry. It is not an Atomic Red Team test, a Wazuh detection, or a validated malicious privilege-escalation test.
 **Reminder:** Keep this checklist honest. Only tick an item after the test/result and its evidence have been checked.
 - [2026-12-15] Snapshot MediClaim-PreChange-20261215-1554 (062505bf-2957-4caf-8ce6-a71ad6b31030) created; mediserver sudo/head auditd tests run and saved under ~/mediclaim-evidence/detection-tests/ (sudo-test-recent.txt, multi-tactic-recent.txt).
+
+
+
+
+
 
 
 
