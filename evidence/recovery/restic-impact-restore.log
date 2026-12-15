@@ -1,0 +1,15 @@
+SIM_START: 2026-12-15T12:15:34Z
+AFFECTED_FILES: 2
+SIM_END: 2026-12-15T12:15:34Z
+PRE_RESTORE_CHECK_FAILS:
+sha256sum: claim-0051.json: No such file or directory
+claim-0051.json: FAILED open or read
+sha256sum: claim-0052.json: No such file or directory
+claim-0052.json: FAILED open or read
+sha256sum: WARNING: 2 listed files could not be read
+RESTORE_START: 2026-12-15T12:15:34Z
+restoring <Snapshot f122eb59 of [/home/yehwach/mediclaim-lab/synthetic-claims] at 2026-12-15 12:14:13.283292295 +0000 UTC by yehwach@mediserver> to /
+Summary: Restored 554 files/dirs (46.729 KiB) in 0:00
+RESTORE_END: 2026-12-15T12:15:35Z
+POST_RESTORE_VERIFY:
+FILES_AFTER: 550 | OK: 550 | NON_OK: 0

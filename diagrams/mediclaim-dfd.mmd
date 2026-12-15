@@ -1,0 +1,34 @@
+﻿flowchart TB
+    subgraph TB_EXT["Trust Boundary 1: External / Untrusted Network"]
+        ATT["External User / Attacker<br/>(Stolen Credentials Scenario)"]
+    end
+
+    subgraph TB_DMZ["Trust Boundary 2: Remote Access / DMZ Zone"]
+        GW["Remote Access / SSH Gateway<br/>(TOTP MFA Hardened)"]
+    end
+
+    subgraph TB_APP["Trust Boundary 3: Application Zone"]
+        APP["MediClaim Claims Processing App<br/>(auditd + Wazuh Agent)"]
+    end
+
+    subgraph TB_DATA["Trust Boundary 4: Database & Backup Zone"]
+        DB[("Synthetic Claims Database")]
+        BAK[("Separate Backup VM / Repository<br/>(restic / Append-Only Mode)")]
+    end
+
+    subgraph TB_MON["Trust Boundary 5: Monitoring / SOC Zone"]
+        WAZ["Wazuh SIEM Manager"]
+    end
+
+    ATT -->|"1. Remote Login (No MFA -> T1078/T1133)"| GW
+    GW -->|"2. Claims API / App Traffic"| APP
+    APP -->|"3. Read/Write Synthetic Claims"| DB
+    APP -.->|"4. Lateral Movement / Staging (Inferred)"| DB
+    APP -->|"5. Scheduled Backup Job"| BAK
+    GW -.->|"Auth / MFA Logs"| WAZ
+    APP -.->|"auditd / Agent Telemetry"| WAZ
+    DB -.->|"DB / System Telemetry"| WAZ
+    BAK -.->|"Backup Status Logs"| WAZ
+
+    linkStyle 0 stroke:#c0392b,stroke-width:2.5px;
+    linkStyle 3 stroke:#c0392b,stroke-width:2.5px,stroke-dasharray:5 5;

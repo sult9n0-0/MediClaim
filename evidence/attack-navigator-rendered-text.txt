@@ -1,0 +1,50 @@
+MITRE ATT&CK NAVIGATOR RENDERED AUDIT
+====================================
+Title: ATT&CK® Navigator
+URL: https://mitre-attack.github.io/attack-navigator/v2/enterprise/
+
+TECHNIQUE IDS
+
+TACTIC HEADERS
+Initial Access
+Initial Access
+Execution
+Execution
+Persistence
+Persistence
+Privilege Escalation
+Privilege Escalation
+Defense Evasion
+Defense Evasion
+Credential Access
+Credential Access
+Discovery
+Discovery
+Lateral Movement
+Lateral Movement
+Collection
+Collection
+Command And Control
+Command And Control
+Exfiltration
+Exfiltration
+Impact
+Impact
+
+VISIBLE CONTROLS
+A | MITRE ATT&CK® Navigator
+
+FULL PAGE TEXT
+MITRE ATT&CK® Navigator
+?
+x
++
+selection controls
+0
+layer controls
+technique controls
+Initial Access	Execution	Persistence	Privilege Escalation	Defense Evasion	Credential Access	Discovery	Lateral Movement	Collection	Command And Control	Exfiltration	Impact
+11 items	34 items	62 items	32 items	69 items	21 items	23 items	18 items	13 items	22 items	9 items	16 items
+Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts	AppleScriptCMSTPCommand-Line InterfaceCompiled HTML FileComponent Object Model and Distributed COMControl Panel ItemsDynamic Data ExchangeExecution through APIExecution through Module LoadExploitation for Client ExecutionGraphical User InterfaceInstallUtilLaunchctlLocal Job SchedulingLSASS DriverMshtaPowerShellRegsvcs/RegasmRegsvr32Rundll32Scheduled TaskScriptingService ExecutionSigned Binary Proxy ExecutionSigned Script Proxy ExecutionSourceSpace after FilenameThird-party SoftwareTrapTrusted Developer UtilitiesUser ExecutionWindows Management InstrumentationWindows Remote ManagementXSL Script Processing	.bash_profile and .bashrcAccessibility FeaturesAccount ManipulationAppCert DLLsAppInit DLLsApplication ShimmingAuthentication PackageBITS JobsBootkitBrowser ExtensionsChange Default File AssociationComponent FirmwareComponent Object Model HijackingCreate AccountDLL Search Order HijackingDylib HijackingEmondExternal Remote ServicesFile System Permissions WeaknessHidden Files and DirectoriesHookingHypervisorImage File Execution Options InjectionKernel Modules and ExtensionsLaunch AgentLaunch DaemonLaunchctlLC_LOAD_DYLIB AdditionLocal Job SchedulingLogin ItemLogon ScriptsLSASS DriverModify Existing ServiceNetsh Helper DLLNew ServiceOffice Application StartupPath InterceptionPlist ModificationPort KnockingPort MonitorsPowerShell ProfileRc.commonRe-opened ApplicationsRedundant AccessRegistry Run Keys / Startup FolderScheduled TaskScreensaverSecurity Support ProviderServer Software ComponentService Registry Permissions WeaknessSetuid and SetgidShortcut ModificationSIP and Trust Provider HijackingStartup ItemsSystem FirmwareSystemd ServiceTime ProvidersTrapValid AccountsWeb ShellWindows Management Instrumentation Event SubscriptionWinlogon Helper DLL	Access Token ManipulationAccessibility FeaturesAppCert DLLsAppInit DLLsApplication ShimmingBypass User Account ControlDLL Search Order HijackingDylib HijackingElevated Execution with PromptEmondExploitation for Privilege EscalationExtra Window Memory InjectionFile System Permissions WeaknessHookingImage File Execution Options InjectionLaunch DaemonNew ServiceParent PID SpoofingPath InterceptionPlist ModificationPort MonitorsPowerShell ProfileProcess InjectionScheduled TaskService Registry Permissions WeaknessSetuid and SetgidSID-History InjectionStartup ItemsSudoSudo CachingValid AccountsWeb Shell	Access Token ManipulationBinary PaddingBITS JobsBypass User Account ControlClear Command HistoryCMSTPCode SigningCompile After DeliveryCompiled HTML FileComponent FirmwareComponent Object Model HijackingConnection ProxyControl Panel ItemsDCShadowDeobfuscate/Decode Files or InformationDisabling Security ToolsDLL Search Order HijackingDLL Side-LoadingExecution GuardrailsExploitation for Defense EvasionExtra Window Memory InjectionFile and Directory Permissions ModificationFile DeletionFile System Logical OffsetsGatekeeper BypassGroup Policy ModificationHidden Files and DirectoriesHidden UsersHidden WindowHISTCONTROLImage File Execution Options InjectionIndicator BlockingIndicator Removal from ToolsIndicator Removal on HostIndirect Command ExecutionInstall Root CertificateInstallUtilLaunchctlLC_MAIN HijackingMasqueradingModify RegistryMshtaNetwork Share Connection RemovalNTFS File AttributesObfuscated Files or InformationParent PID SpoofingPlist ModificationPort KnockingProcess DoppelgängingProcess HollowingProcess InjectionRedundant AccessRegsvcs/RegasmRegsvr32RootkitRundll32ScriptingSigned Binary Proxy ExecutionSigned Script Proxy ExecutionSIP and Trust Provider HijackingSoftware PackingSpace after FilenameTemplate InjectionTimestompTrusted Developer UtilitiesValid AccountsVirtualization/Sandbox EvasionWeb ServiceXSL Script Processing	Account ManipulationBash HistoryBrute ForceCredential DumpingCredentials from Web BrowsersCredentials in FilesCredentials in RegistryExploitation for Credential AccessForced AuthenticationHookingInput CaptureInput PromptKerberoastingKeychainLLMNR/NBT-NS Poisoning and RelayNetwork SniffingPassword Filter DLLPrivate KeysSecurityd MemorySteal Web Session CookieTwo-Factor Authentication Interception	Account DiscoveryApplication Window DiscoveryBrowser Bookmark DiscoveryDomain Trust DiscoveryFile and Directory DiscoveryNetwork Service ScanningNetwork Share DiscoveryNetwork SniffingPassword Policy DiscoveryPeripheral Device DiscoveryPermission Groups DiscoveryProcess DiscoveryQuery RegistryRemote System DiscoverySecurity Software DiscoverySoftware DiscoverySystem Information DiscoverySystem Network Configuration DiscoverySystem Network Connections DiscoverySystem Owner/User DiscoverySystem Service DiscoverySystem Time DiscoveryVirtualization/Sandbox Evasion	AppleScriptApplication Deployment SoftwareComponent Object Model and Distributed COMExploitation of Remote ServicesInternal SpearphishingLogon ScriptsPass the HashPass the TicketRemote Desktop ProtocolRemote File CopyRemote ServicesReplication Through Removable MediaShared WebrootSSH HijackingTaint Shared ContentThird-party SoftwareWindows Admin SharesWindows Remote Management	Audio CaptureAutomated CollectionClipboard DataData from Information RepositoriesData from Local SystemData from Network Shared DriveData from Removable MediaData StagedEmail CollectionInput CaptureMan in the BrowserScreen CaptureVideo Capture	Commonly Used PortCommunication Through Removable MediaConnection ProxyCustom Command and Control ProtocolCustom Cryptographic ProtocolData EncodingData ObfuscationDomain FrontingDomain Generation AlgorithmsFallback ChannelsMulti-hop ProxyMulti-Stage ChannelsMultiband CommunicationMultilayer EncryptionPort KnockingRemote Access ToolsRemote File CopyStandard Application Layer ProtocolStandard Cryptographic ProtocolStandard Non-Application Layer ProtocolUncommonly Used PortWeb Service	Automated ExfiltrationData CompressedData EncryptedData Transfer Size LimitsExfiltration Over Alternative ProtocolExfiltration Over Command and Control ChannelExfiltration Over Other Network MediumExfiltration Over Physical MediumScheduled Transfer	Account Access RemovalData DestructionData Encrypted for ImpactDefacementDisk Content WipeDisk Structure WipeEndpoint Denial of ServiceFirmware CorruptionInhibit System RecoveryNetwork Denial of ServiceResource HijackingRuntime Data ManipulationService StopStored Data ManipulationSystem Shutdown/RebootTransmitted Data Manipulation
+legend
+MITRE ATT&CK® Navigator v2.3.2

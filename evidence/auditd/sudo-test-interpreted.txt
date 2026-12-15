@@ -1,0 +1,56 @@
+----
+type=PROCTITLE msg=audit(12/13/2026 03:56:39.466:413) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules 
+type=PATH msg=audit(12/13/2026 03:56:39.466:413) : item=0 name=/usr/bin/ inode=525528 dev=fc:00 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:56:39.466:413) : cwd=/home/yehwach 
+type=SOCKADDR msg=audit(12/13/2026 03:56:39.466:413) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 } 
+type=SYSCALL msg=audit(12/13/2026 03:56:39.466:413) : arch=x86_64 syscall=sendto success=yes exit=1084 a0=0x3 a1=0x7ffea78a0930 a2=0x43c a3=0x0 items=1 ppid=3471 pid=3485 auid=yehwach uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=6 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null) 
+type=CONFIG_CHANGE msg=audit(12/13/2026 03:56:39.466:413) : auid=yehwach ses=6 subj=unconfined op=add_rule key=sudo-execution list=exit res=yes 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:03.000:418) : proctitle=sudo -k 
+type=PATH msg=audit(12/13/2026 03:57:03.000:418) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:03.000:418) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:03.000:418) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:03.000:418) : argc=2 a0=sudo a1=-k 
+type=SYSCALL msg=audit(12/13/2026 03:57:03.000:418) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58209569dfc0 a1=0x58209569a660 a2=0x582095712c90 a3=0x58209569a660 items=2 ppid=2166 pid=3494 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:03.008:419) : proctitle=sudo true 
+type=PATH msg=audit(12/13/2026 03:57:03.008:419) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:03.008:419) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:03.008:419) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:03.008:419) : argc=2 a0=sudo a1=true 
+type=SYSCALL msg=audit(12/13/2026 03:57:03.008:419) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5820956a6230 a1=0x5820956a61f0 a2=0x582095712c90 a3=0x5820956a61f0 items=2 ppid=2166 pid=3495 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:11.750:428) : proctitle=sudo ausearch -k sudo-execution -ts recent -i 
+type=PATH msg=audit(12/13/2026 03:57:11.750:428) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:11.750:428) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:11.750:428) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:11.750:428) : argc=7 a0=sudo a1=ausearch a2=-k a3=sudo-execution a4=-ts a5=recent a6=-i 
+type=SYSCALL msg=audit(12/13/2026 03:57:11.750:428) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58209567eeb0 a1=0x58209570c430 a2=0x582095712c90 a3=0x582095618c60 items=2 ppid=2166 pid=3498 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:51.292:436) : proctitle=sudo auditctl -l 
+type=PATH msg=audit(12/13/2026 03:57:51.292:436) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:51.292:436) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:51.292:436) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:51.292:436) : argc=3 a0=sudo a1=auditctl a2=-l 
+type=SYSCALL msg=audit(12/13/2026 03:57:51.292:436) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5820956f17b0 a1=0x5820956a3990 a2=0x582095712c90 a3=0x8 items=2 ppid=2166 pid=3505 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:51.320:444) : proctitle=sudo auditctl -s 
+type=PATH msg=audit(12/13/2026 03:57:51.320:444) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:51.320:444) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:51.320:444) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:51.320:444) : argc=3 a0=sudo a1=auditctl a2=-s 
+type=SYSCALL msg=audit(12/13/2026 03:57:51.320:444) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5820957121e0 a1=0x5820956c9e30 a2=0x582095712c90 a3=0x8 items=2 ppid=2166 pid=3510 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:51.352:452) : proctitle=sudo ausearch -k sudo-execution -ts recent --raw 
+type=PATH msg=audit(12/13/2026 03:57:51.352:452) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:51.352:452) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:51.352:452) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:51.352:452) : argc=7 a0=sudo a1=ausearch a2=-k a3=sudo-execution a4=-ts a5=recent a6=--raw 
+type=SYSCALL msg=audit(12/13/2026 03:57:51.352:452) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58209562ed20 a1=0x58209570c430 a2=0x582095712c90 a3=0x8 items=2 ppid=2166 pid=3516 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=PROCTITLE msg=audit(12/13/2026 03:57:51.374:460) : proctitle=sudo ausearch -k sudo-execution -ts recent -i 
+type=PATH msg=audit(12/13/2026 03:57:51.374:460) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/13/2026 03:57:51.374:460) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/13/2026 03:57:51.374:460) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/13/2026 03:57:51.374:460) : argc=7 a0=sudo a1=ausearch a2=-k a3=sudo-execution a4=-ts a5=recent a6=-i 
+type=SYSCALL msg=audit(12/13/2026 03:57:51.374:460) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5820957123a0 a1=0x58209570c430 a2=0x582095712c90 a3=0x8 items=2 ppid=2166 pid=3520 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=6 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 

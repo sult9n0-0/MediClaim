@@ -1,0 +1,42 @@
+type=CONFIG_CHANGE msg=audit(1797134199.466:413): auid=1000 ses=6 subj=unconfined op=add_rule key="sudo-execution" list=4 res=1AUID="yehwach"
+type=SYSCALL msg=audit(1797134199.466:413): arch=c000003e syscall=44 success=yes exit=1084 a0=3 a1=7ffea78a0930 a2=43c a3=0 items=1 ppid=3471 pid=3485 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts1 ses=6 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=sendto AUID="yehwach" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=SOCKADDR msg=audit(1797134199.466:413): saddr=100000000000000000000000SADDR={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 }
+type=CWD msg=audit(1797134199.466:413): cwd="/home/yehwach"
+type=PATH msg=audit(1797134199.466:413): item=0 name="/usr/bin/" inode=525528 dev=fc:00 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134199.466:413): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SYSCALL msg=audit(1797134223.000:418): arch=c000003e syscall=59 success=yes exit=0 a0=58209569dfc0 a1=58209569a660 a2=582095712c90 a3=58209569a660 items=2 ppid=2166 pid=3494 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134223.000:418): argc=2 a0="sudo" a1="-k"
+type=CWD msg=audit(1797134223.000:418): cwd="/home/yehwach"
+type=PATH msg=audit(1797134223.000:418): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134223.000:418): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134223.000:418): proctitle=7375646F002D6B
+type=SYSCALL msg=audit(1797134223.008:419): arch=c000003e syscall=59 success=yes exit=0 a0=5820956a6230 a1=5820956a61f0 a2=582095712c90 a3=5820956a61f0 items=2 ppid=2166 pid=3495 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134223.008:419): argc=2 a0="sudo" a1="true"
+type=CWD msg=audit(1797134223.008:419): cwd="/home/yehwach"
+type=PATH msg=audit(1797134223.008:419): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134223.008:419): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134223.008:419): proctitle=7375646F0074727565
+type=SYSCALL msg=audit(1797134231.750:428): arch=c000003e syscall=59 success=yes exit=0 a0=58209567eeb0 a1=58209570c430 a2=582095712c90 a3=582095618c60 items=2 ppid=2166 pid=3498 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134231.750:428): argc=7 a0="sudo" a1="ausearch" a2="-k" a3="sudo-execution" a4="-ts" a5="recent" a6="-i"
+type=CWD msg=audit(1797134231.750:428): cwd="/home/yehwach"
+type=PATH msg=audit(1797134231.750:428): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134231.750:428): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134231.750:428): proctitle=7375646F006175736561726368002D6B007375646F2D657865637574696F6E002D747300726563656E74002D69
+type=SYSCALL msg=audit(1797134271.292:436): arch=c000003e syscall=59 success=yes exit=0 a0=5820956f17b0 a1=5820956a3990 a2=582095712c90 a3=8 items=2 ppid=2166 pid=3505 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134271.292:436): argc=3 a0="sudo" a1="auditctl" a2="-l"
+type=CWD msg=audit(1797134271.292:436): cwd="/home/yehwach"
+type=PATH msg=audit(1797134271.292:436): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134271.292:436): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134271.292:436): proctitle=7375646F00617564697463746C002D6C
+type=SYSCALL msg=audit(1797134271.320:444): arch=c000003e syscall=59 success=yes exit=0 a0=5820957121e0 a1=5820956c9e30 a2=582095712c90 a3=8 items=2 ppid=2166 pid=3510 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134271.320:444): argc=3 a0="sudo" a1="auditctl" a2="-s"
+type=CWD msg=audit(1797134271.320:444): cwd="/home/yehwach"
+type=PATH msg=audit(1797134271.320:444): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134271.320:444): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134271.320:444): proctitle=7375646F00617564697463746C002D73
+type=SYSCALL msg=audit(1797134271.352:452): arch=c000003e syscall=59 success=yes exit=0 a0=58209562ed20 a1=58209570c430 a2=582095712c90 a3=8 items=2 ppid=2166 pid=3516 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=6 comm="sudo" exe="/usr/bin/sudo" subj=unconfined key="sudo-execution"ARCH=x86_64 SYSCALL=execve AUID="yehwach" UID="yehwach" GID="yehwach" EUID="root" SUID="root" FSUID="root" EGID="yehwach" SGID="yehwach" FSGID="yehwach"
+type=EXECVE msg=audit(1797134271.352:452): argc=7 a0="sudo" a1="ausearch" a2="-k" a3="sudo-execution" a4="-ts" a5="recent" a6="--raw"
+type=CWD msg=audit(1797134271.352:452): cwd="/home/yehwach"
+type=PATH msg=audit(1797134271.352:452): item=0 name="/usr/bin/sudo" inode=543394 dev=fc:00 mode=0104755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PATH msg=audit(1797134271.352:452): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=565496 dev=fc:00 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0OUID="root" OGID="root"
+type=PROCTITLE msg=audit(1797134271.352:452): proctitle=7375646F006175736561726368002D6B007375646F2D657865637574696F6E002D747300726563656E74002D2D726177

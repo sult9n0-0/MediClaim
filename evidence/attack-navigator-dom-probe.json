@@ -1,0 +1,806 @@
+[
+  {
+    "id": "T1078",
+    "name": "Valid Accounts",
+    "found": true,
+    "matchCount": 12,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "Valid Accounts",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 38,
+          "y": 479,
+          "width": 77,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "Valid Accounts",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 35,
+          "y": 473,
+          "width": 141,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "Valid Accounts",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 35,
+          "y": 479,
+          "width": 141,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 143,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c1"
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  },
+  {
+    "id": "T1133",
+    "name": "External Remote Services",
+    "found": true,
+    "matchCount": 6,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "External Remote Services",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 38,
+          "y": 235,
+          "width": 132,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "External Remote Services",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 35,
+          "y": 229,
+          "width": 141,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "External Remote Services",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 35,
+          "y": 235,
+          "width": 141,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 143,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c1"
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  },
+  {
+    "id": "T1018",
+    "name": "Remote System Discovery",
+    "found": true,
+    "matchCount": 3,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "Remote System Discovery",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 961,
+          "y": 504,
+          "width": 136,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote System Discovery </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "Remote System Discovery",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 958,
+          "y": 498,
+          "width": 186,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote System Discovery </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "Remote System Discovery",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 958,
+          "y": 504,
+          "width": 186,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote System Discovery </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "Account DiscoveryApplication Window DiscoveryBrowser Bookmark DiscoveryDomain Trust DiscoveryFile and Directory DiscoveryNetwork Service ScanningNetwork Share DiscoveryNetwork SniffingPassword Policy DiscoveryPeripheral Device DiscoveryPermission Groups DiscoveryProcess DiscoveryQuery RegistryRemote",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 957,
+          "y": 165,
+          "width": 188,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Account Discovery </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Application Window Discovery </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Browser Bookmark Discovery </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Domain Trust Discovery </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> File and Directory Discovery </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Network Service Scanning </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" sty"
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  },
+  {
+    "id": "T1021",
+    "name": "Remote Services",
+    "found": true,
+    "matchCount": 3,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "Remote Services",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 1149,
+          "y": 492,
+          "width": 86,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote Services </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "Remote Services",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 1146,
+          "y": 486,
+          "width": 141,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote Services </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "Remote Services",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1146,
+          "y": 492,
+          "width": 141,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote Services </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "AppleScriptApplication Deployment SoftwareComponent Object Model and Distributed COMExploitation of Remote ServicesInternal SpearphishingLogon ScriptsPass the HashPass the TicketRemote Desktop ProtocolRemote File CopyRemote ServicesReplication Through Removable MediaShared WebrootSSH HijackingTaint ",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1145,
+          "y": 165,
+          "width": 143,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> AppleScript </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Application Deployment Software </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Component Object Model and Distributed COM </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploitation of Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Internal Spearphishing </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Logon Scripts </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\""
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  },
+  {
+    "id": "T1005",
+    "name": "Data from Local System",
+    "found": true,
+    "matchCount": 3,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "Data from Local System",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 1292,
+          "y": 286,
+          "width": 125,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Local System </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "Data from Local System",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 1289,
+          "y": 280,
+          "width": 131,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Local System </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "Data from Local System",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1289,
+          "y": 286,
+          "width": 131,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Local System </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "Audio CaptureAutomated CollectionClipboard DataData from Information RepositoriesData from Local SystemData from Network Shared DriveData from Removable MediaData StagedEmail CollectionInput CaptureMan in the BrowserScreen CaptureVideo Capture",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1288,
+          "y": 165,
+          "width": 133,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Audio Capture </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Automated Collection </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Clipboard Data </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Information Repositories </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Local System </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Network Shared Drive </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-c"
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  },
+  {
+    "id": "T1041",
+    "name": "Exfiltration Over C2 Channel",
+    "found": false,
+    "matches": []
+  },
+  {
+    "id": "T1059",
+    "name": "Command and Scripting Interpreter",
+    "found": false,
+    "matches": []
+  },
+  {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact",
+    "found": true,
+    "matchCount": 3,
+    "ancestors": [
+      {
+        "tag": "SPAN",
+        "text": "Data Encrypted for Impact",
+        "className": "",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "style": "border-color: yellow; color: black;"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(255, 255, 0)",
+        "bounds": {
+          "x": 1710,
+          "y": 222,
+          "width": 139,
+          "height": 16
+        },
+        "outerHTML": "<span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Encrypted for Impact </span>"
+      },
+      {
+        "tag": "DIV",
+        "text": "Data Encrypted for Impact",
+        "className": "cell link noselect full",
+        "attributes": {
+          "_ngcontent-apa-c12": "",
+          "class": "cell link noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgba(0, 0, 0, 0.05)",
+        "bounds": {
+          "x": 1708,
+          "y": 216,
+          "width": 162,
+          "height": 28
+        },
+        "outerHTML": "<div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Encrypted for Impact </span></div>"
+      },
+      {
+        "tag": "TECHNIQUE-CELL",
+        "text": "Data Encrypted for Impact",
+        "className": "",
+        "attributes": {
+          "_nghost-apa-c12": ""
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1708,
+          "y": 222,
+          "width": 162,
+          "height": 16
+        },
+        "outerHTML": "<technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Encrypted for Impact </span></div></technique-cell>"
+      },
+      {
+        "tag": "TD",
+        "text": "Account Access RemovalData DestructionData Encrypted for ImpactDefacementDisk Content WipeDisk Structure WipeEndpoint Denial of ServiceFirmware CorruptionInhibit System RecoveryNetwork Denial of ServiceResource HijackingRuntime Data ManipulationService StopStored Data ManipulationSystem Shutdown/Reb",
+        "className": "techniques column full",
+        "attributes": {
+          "class": "techniques column full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 1707,
+          "y": 165,
+          "width": 164,
+          "height": 1833
+        },
+        "outerHTML": "<td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Account Access Removal </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Destruction </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Encrypted for Impact </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Defacement </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Disk Content Wipe </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Disk Structure Wipe </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: bla"
+      },
+      {
+        "tag": "TR",
+        "text": "Drive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 165,
+          "width": 1837,
+          "height": 1833
+        },
+        "outerHTML": "<tr><!----><td class=\"techniques column full\"><!----><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Drive-by Compromise </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Exploit Public-Facing Application </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Hardware Additions </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Replication Through Removable Media </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-apa-c12=\"\" style=\"border-color: yellow; color: black;\"> Spearphishing Attachment </span></div></technique-cell><technique-cell _nghost-apa-c12=\"\"><div _ngcontent-apa-c12=\"\" class=\"cell link noselect full\"><span _ngcon"
+      },
+      {
+        "tag": "TABLE",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "",
+        "attributes": {},
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1887
+        },
+        "outerHTML": "<table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-25\" cdk-describedby-host=\"\" class"
+      },
+      {
+        "tag": "DIV",
+        "text": "Initial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExpl",
+        "className": "dataTable noselect full",
+        "attributes": {
+          "class": "dataTable noselect full"
+        },
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "bounds": {
+          "x": 34,
+          "y": 111,
+          "width": 1837,
+          "height": 1902
+        },
+        "outerHTML": "<div class=\"dataTable noselect full\"><table><tr style=\"background: none; color: black;\"><!----><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-19\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Initial Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-20\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Execution </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-21\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Persistence </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-22\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Privilege Escalation </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-23\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Defense Evasion </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-message-24\" cdk-describedby-host=\"\" class=\"cell link header full\" style=\"border-width: 0px;\"> Credential Access </div></td><td class=\"header column full\"><div mattooltipposition=\"right\" aria-describedby=\"cdk-describedby-mess"
+      }
+    ]
+  }
+]

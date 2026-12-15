@@ -1,0 +1,38 @@
+﻿Timestamp: 2026-12-15T15:30:56.4540000+04:00
+Host Total RAM (GB): 7.79
+Host Free RAM at Capture (GB): 1.53
+
+--- Registered VMs ---
+"MediClaim-Ubuntu" {9baf5a5a-66f8-47e5-9544-8f694829ba7d}
+"MediClaim-TestHost" {1a71d815-e4b6-461e-bebe-b3cd128ecb79}
+
+--- MediClaim-Ubuntu Info ---
+name="MediClaim-Ubuntu"
+ostype="Ubuntu (64-bit)"
+memory=4096
+cpus=2
+natnet1="nat"
+nic1="nat"
+nic2="none"
+nic3="none"
+nic4="none"
+nic5="none"
+nic6="none"
+nic7="none"
+nic8="none"
+CurrentSnapshotName="MediClaim-Expanded-Storage"
+
+--- MediClaim-TestHost Info ---
+name="MediClaim-TestHost"
+ostype="Ubuntu (64-bit)"
+memory=2048
+cpus=2
+intnet1="MC-DMZ"
+nic1="intnet"
+nic2="none"
+nic3="none"
+nic4="none"
+nic5="none"
+nic6="none"
+nic7="none"
+nic8="none"

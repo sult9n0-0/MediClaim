@@ -1,0 +1,67 @@
+﻿# Change Healthcare Cyberattack — Incident Narrative
+
+**Project:** Detect, Harden, Recover
+**Research date:** 2026-12-13
+
+## Incident overview
+
+In February 2024, Change Healthcare, a major healthcare technology and claims-processing organization within UnitedHealth Group, experienced a ransomware and data-theft incident that disrupted healthcare administration and services across the United States.
+
+In testimony to the U.S. House Energy and Commerce Committee on May 1, 2024, UnitedHealth Group CEO Andrew Witty stated that compromised credentials were used on February 12, 2024, to remotely access a Change Healthcare Citrix portal. The portal did not have multi-factor authentication (MFA) enabled. According to his account, the threat actor subsequently moved laterally within the organization's systems and exfiltrated data. Ransomware was deployed nine days after the initial access.
+
+Witty identified the criminal operation as ALPHV, also known as BlackCat. He stated that the ransomware encrypted Change Healthcare systems and that the company disconnected affected environments to contain the incident. The response included working with external security specialists, rebuilding infrastructure, replacing devices, rotating credentials, and restoring services.
+
+The incident caused substantial disruption to healthcare operations. Providers experienced difficulties with claims processing and payments, while pharmacies and other healthcare organizations faced operational challenges. The incident also exposed sensitive information. Witty's testimony described files containing protected health information (PHI) and personally identifiable information (PII).
+
+The U.S. Department of Health and Human Services Office for Civil Rights (HHS OCR) opened investigations concerning the incident and HIPAA compliance. HHS's incident FAQ records that Change Healthcare notified OCR on July 31, 2025, that approximately 192.7 million individuals were impacted.
+
+## Confirmed facts
+
+The following points are directly supported by the cited public sources:
+
+1. Compromised credentials were used to access a Change Healthcare Citrix remote-access portal on February 12, 2024.
+2. The portal did not have MFA enabled, according to UnitedHealth Group CEO Andrew Witty.
+3. The threat actor moved laterally within the organization's systems.
+4. Data was exfiltrated.
+5. ALPHV/BlackCat ransomware was deployed on February 21, 2024.
+6. UnitedHealth Group disconnected affected environments as part of its containment response.
+7. HHS OCR investigated the incident and its HIPAA implications.
+8. HHS records a reported impact of approximately 192.7 million individuals, based on Change Healthcare's July 31, 2025 notification.
+
+## Defensive analysis and inferences
+
+The following are analytical conclusions. They should not be presented as independently established details of the actual intrusion:
+
+- Requiring MFA on every externally accessible remote-access service could have reduced the risk of access through compromised passwords.
+- Strong identity governance and least-privilege access could have constrained the usefulness of a compromised account.
+- Network segmentation and restricted administrative pathways could have limited opportunities for lateral movement.
+- Centralized endpoint and authentication monitoring could have improved visibility into unusual account activity.
+- Isolated, access-controlled backups could have improved recovery resilience.
+- Tested incident-response procedures could have helped coordinate containment, restoration, and communications.
+
+The available testimony does not establish every technical detail of the initial credential compromise, the complete internal attack path, or every security control that was present or absent. This report therefore avoids inventing those details.
+
+## Relevance to the MediClaim simulation
+
+MediClaim is a fictional healthcare claims-processing environment. The lab will model the defensive lessons of this incident rather than reproduce the real intrusion.
+
+The project will test:
+
+1. Strong authentication for remote access.
+2. Endpoint telemetry and centralized detection.
+3. Detection of suspicious privilege and account activity.
+4. Network segmentation between remote access, application, and database/backup zones.
+5. Restricted backup access and tested restoration.
+6. Incident response and evidence preservation.
+
+All experiments will use synthetic data and isolated, authorized virtual machines.
+
+## Sources
+
+1. Witty, A. (2024, May 1). Testimony before the House Energy and Commerce Committee, Subcommittee on Oversight and Investigations. UnitedHealth Group. https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-U5.pdf
+
+2. U.S. Department of Health and Human Services, Office for Civil Rights. Change Healthcare Cybersecurity Incident Frequently Asked Questions. https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html
+
+3. U.S. Senate Committee on Finance. (2024, May 1). Hacking America's Health Care: Assessing the Change Healthcare Cyberattack and What's Next. U.S. Government Publishing Office. https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/html/CHRG-118shrg63595.htm
+
+**Access date:** December 13, 2026.

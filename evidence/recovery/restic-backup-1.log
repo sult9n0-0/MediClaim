@@ -1,0 +1,20 @@
+START: 2026-12-15T12:14:10Z
+created restic repository a5d1badb86 at /home/yehwach/mediclaim-lab/restic-repo
+
+Please note that knowledge of your password is required to access
+the repository. Losing your password means that your data is
+irrecoverably lost.
+no parent snapshot found, will read all files
+
+Files:         550 new,     0 changed,     0 unmodified
+Dirs:            4 new,     0 changed,     0 unmodified
+Added to the repository: 243.676 KiB (115.547 KiB stored)
+
+processed 550 files, 46.729 KiB in 0:57
+snapshot f122eb59 saved
+END: 2026-12-15T12:15:11Z
+ID        Time                 Host        Tags                Paths
+-----------------------------------------------------------------------------------------------------------
+f122eb59  2026-12-15 12:14:13  mediserver  synthetic-baseline  /home/yehwach/mediclaim-lab/synthetic-claims
+-----------------------------------------------------------------------------------------------------------
+1 snapshots

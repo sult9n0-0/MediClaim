@@ -1,0 +1,93 @@
+﻿{
+    "name":  "MediClaim - Change Healthcare Incident Mapping",
+    "versions":  {
+                     "attack":  "18",
+                     "navigator":  "5.2.0",
+                     "layer":  "4.5"
+                 },
+    "domain":  "enterprise-attack",
+    "description":  "Eight ATT\u0026CK techniques mapped to the publicly documented Change Healthcare incident. Confirmed means supported by cited incident evidence; inferred means plausible but not established; lab-tested is reserved for techniques reproduced and verified in the MediClaim lab.",
+    "sorting":  0,
+    "layout":  {
+                   "layout":  "side",
+                   "showID":  true,
+                   "showName":  true,
+                   "showAggregateScores":  false,
+                   "countUnscored":  false,
+                   "aggregateFunction":  "average",
+                   "expandedSubtechniques":  "annotated"
+               },
+    "hideDisabled":  false,
+    "techniques":  [
+                       {
+                           "techniqueID":  "T1078",
+                           "tactic":  "initial-access",
+                           "color":  "#2E8B57",
+                           "comment":  "CONFIRMED: Compromised credentials were used to access the Citrix remote-access portal. See incident narrative and source [1].",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1133",
+                           "tactic":  "initial-access",
+                           "color":  "#2E8B57",
+                           "comment":  "CONFIRMED: Initial access involved the externally accessible Citrix remote-access portal. See incident narrative and source [1].",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1018",
+                           "tactic":  "discovery",
+                           "color":  "#F4B942",
+                           "comment":  "INFERRED: Internal system discovery is plausible, but the cited sources do not establish this specific technique.",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1021",
+                           "tactic":  "lateral-movement",
+                           "color":  "#F4B942",
+                           "comment":  "INFERRED: Lateral movement was reported, but the specific remote-service mechanism was not identified.",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1005",
+                           "tactic":  "collection",
+                           "color":  "#F4B942",
+                           "comment":  "INFERRED: Local data collection is plausible, but the exact collection method is not established.",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1041",
+                           "tactic":  "exfiltration",
+                           "color":  "#F4B942",
+                           "comment":  "INFERRED: Data exfiltration was reported, but the transfer channel is not established.",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1059",
+                           "tactic":  "execution",
+                           "color":  "#F4B942",
+                           "comment":  "INFERRED: Command or scripting execution is plausible, but its use in this incident is not established by the cited sources.",
+                           "enabled":  true
+                       },
+                       {
+                           "techniqueID":  "T1486",
+                           "tactic":  "impact",
+                           "color":  "#2E8B57",
+                           "comment":  "CONFIRMED: ALPHV/BlackCat ransomware encrypted Change Healthcare systems. See incident narrative and source [1].",
+                           "enabled":  true
+                       }
+                   ],
+    "legendItems":  [
+                        {
+                            "label":  "Confirmed - supported by public incident evidence",
+                            "color":  "#2E8B57"
+                        },
+                        {
+                            "label":  "Inferred - plausible, not established by incident evidence",
+                            "color":  "#F4B942"
+                        },
+                        {
+                            "label":  "Lab-tested - reproduced and verified in MediClaim lab",
+                            "color":  "#2878B5"
+                        }
+                    ]
+}

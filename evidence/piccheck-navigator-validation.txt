@@ -1,0 +1,46 @@
+Direct Visual Observations vs. Prompt Expectations
+
+Direct visual observations come strictly from inspecting the provided low-resolution screenshot. Prompt expectations (expected IDs, tactic mappings, hex colour codes, and legend labels) are external reference criteria—they cannot be treated as verified merely because they were stated in the prompt.
+
+Image quality & readability: The screenshot is low-resolution and small. While column headers (such as Initial Access, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Lateral Movement, Collection, Command And Control, Exfiltration, and Impact) and item counts (e.g., 11 items, 34 items) are broadly legible, most individual technique labels are small and blurry, and explicit technique IDs (such as T1078 or T1059) are not visibly readable in the matrix cells.
+
+Colours in the matrix: Multiple shaded/coloured cells appear across tactic columns—including greenish/olive-green cells and yellowish/tan/amber cells. Exact hex values (such as #2E8B57, #F4B942, or #2878B5) cannot be visually confirmed from the image alone. No clearly distinct bright/medium blue technique cells stand out at a glance, though fine colour distinctions are limited by image resolution and compression.
+
+Legend bar: At the bottom-right, a collapsed bar shows ^ legend on the right side. The legend contents (Confirmed, Inferred, Lab-tested and their associated colours) are not visibly expanded or readable in the image.
+
+Expected Techniques Verification
+
+Because explicit Txxxx IDs are not visibly readable in the matrix and individual technique rows are largely small/blurry at this resolution, ID readability cannot be confirmed visually.
+
+Expected Technique	Tactic	ID Visually Readable?	Tactic Placement	Colour Consistency	Category
+T1078	Initial Access	Unreadable in image	Cannot confirm specific T1078 row due to low resolution/unreadable ID	Cannot confirm #2E8B57 or row-level match	NOT VERIFIED
+T1133	Initial Access	Unreadable in image	Cannot confirm specific T1133 row due to low resolution/unreadable ID	Cannot confirm #2E8B57 or row-level match	NOT VERIFIED
+T1018	Discovery	Unreadable in image	Cannot confirm specific T1018 row due to low resolution/unreadable ID	Cannot confirm #F4B942 or row-level match	NOT VERIFIED
+T1021	Lateral Movement	Unreadable in image	Cannot confirm specific T1021 row due to low resolution/unreadable ID	Cannot confirm #F4B942 or row-level match	NOT VERIFIED
+T1005	Collection	Unreadable in image	Cannot confirm specific T1005 row due to low resolution/unreadable ID	Cannot confirm #F4B942 or row-level match	NOT VERIFIED
+T1041	Exfiltration	Unreadable in image	Cannot confirm specific T1041 row due to low resolution/unreadable ID	Cannot confirm #F4B942 or row-level match	NOT VERIFIED
+T1059	Execution	Unreadable in image	Cannot confirm specific T1059 row due to low resolution/unreadable ID	Cannot confirm #F4B942 or row-level match	NOT VERIFIED
+T1486	Impact	Unreadable in image	Cannot confirm specific T1486 row due to low resolution/unreadable ID	Cannot confirm #2E8B57 or row-level match	NOT VERIFIED
+Legend, Colours, Unexpected Cells, and Missing Entries
+
+VERIFIED
+
+A MITRE ATT&CK Navigator matrix layout with 12 tactic columns and a legend control bar at the bottom-right is visible.
+
+Coloured/highlighted cells (greenish and yellowish tones) are present across multiple columns in the matrix.
+
+No clearly visible blue technique cells stand out in the matrix (subject to low-resolution colour fidelity).
+
+NOT VERIFIED
+
+Legend labels and colours: The legend bar at the bottom-right appears collapsed (^ legend), so Confirmed (green), Inferred (yellow), and Lab-tested (blue) are not visibly displayed or readable.
+
+Exact hex colours: Visual inspection cannot verify #2E8B57, #F4B942, or #2878B5.
+
+Missing entries: Because the technique text/IDs are too small/blurry to read reliably across the columns, it cannot be verified whether any expected techniques are missing from the matrix.
+
+DISCREPANCY
+
+Expected legend vs. visible legend state: The prompt expects the legend to show Confirmed green, Inferred yellow, and Lab-tested blue, whereas the visible legend bar is collapsed and does not show these labels or swatches in the image.
+
+Numerous highlighted cells vs. small expected set: The prompt specifies only eight expected techniques across seven tactics, whereas many more coloured cells appear across the visible matrix—meaning either extra/unexpected highlighted cells are present or additional techniques were coloured in the layer (exact identities cannot be confirmed due to low text legibility).

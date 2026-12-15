@@ -1,0 +1,5 @@
+START_UTC=2026-12-15T13:31:56.673044+00:00
+END_UTC=2026-12-15T13:31:56.688257+00:00
+AFFECTED_FILES=100
+TEST_DIR=/home/yehwach/mediclaim-lab/sim-encrypt-copy
+REVERSIBLE=zlib+base64_simulated_encryption

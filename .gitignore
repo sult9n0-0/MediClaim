@@ -29,3 +29,12 @@ totp-secrets/
 
 .vscode/
 .idea/
+
+# Operating system installation images
+*.iso
+lab/iso/SHA256SUMS
+
+# Node.js dependencies and Playwright temporary output
+node_modules/
+playwright-report/
+test-results/

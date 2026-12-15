@@ -1,0 +1,7 @@
+﻿# Part B3 - Custom Detection Rule Specifications
+
+- Rule 1 (Privilege Escalation / Sudo Execution): ATT&CK T1548.003 | Source: Linux auditd (execve/sudo) | Logic: Detect sudo invocations or privilege elevation commands | False positives: Authorized admin maintenance | Severity: Medium
+- Rule 2 (Identity & Account File Modification): ATT&CK T1098 / T1136 | Source: Linux auditd (-w /etc/passwd, /etc/shadow, /etc/group, /etc/gshadow -p wa -k identity) | Logic: Alert on write or attribute changes to identity files | False positives: Package manager user/group hooks or planned admin changes | Severity: High
+- Rule 3 (Sudoers / Privilege Config Tampering): ATT&CK T1548.003 | Source: Linux auditd (-w /etc/sudoers -p wa -k privilege-config) | Logic: Alert on changes to sudoers or sudoers.d rules | False positives: Configuration management runs | Severity: High
+- Rule 4 (Bulk File Modification / Ransomware Staging): ATT&CK T1486 | Source: Linux auditd / file integrity monitoring | Logic: Detect rapid file overwrites, renames, or deletions in monitored data paths | False positives: Legitimate batch jobs or backup/restore runs | Severity: Critical
+- Rule 5 (Repeated Authentication / MFA Failures): ATT&CK T1110 | Source: Linux auth log / PAM / SSH / Wazuh auth decoder | Logic: Trigger when multiple authentication or MFA failures occur from a source within a short window | False positives: Typos or misconfigured client/TOTP clock skew | Severity: Medium

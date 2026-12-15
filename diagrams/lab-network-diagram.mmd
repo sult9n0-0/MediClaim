@@ -1,0 +1,17 @@
+﻿flowchart LR
+    subgraph HOST["Windows 11 Host (~7.79 GB RAM, VirtualBox 7.2.22)"]
+        PS["PowerShell / SSH Client<br/>127.0.0.1:2222"]
+    end
+    subgraph CURRENT["Current Active Lab (Single Running VM)"]
+        UBU["MediClaim-Ubuntu (mediserver)<br/>Ubuntu 24.04.5 LTS | 4096 MB RAM, 2 vCPU<br/>auditd + PAM TOTP (staged)"]
+    end
+    subgraph PLANNED["Planned Staged Zones (Not Yet Active)"]
+        DMZ["MC-DMZ (10.10.10.0/24)<br/>Test / Attacker VM (10.10.10.10)"]
+        APP["MC-APP (10.10.20.0/24)<br/>MediClaim Endpoint (10.10.20.10)"]
+        DATA["MC-DATA (10.10.30.0/24)<br/>DB / Backup VM (10.10.30.10)"]
+        MON["MC-MON (10.10.40.0/24)<br/>Wazuh Server (10.10.40.10)"]
+    end
+    PS -->|"SSH NAT Forward (:2222 -> :22)"| UBU
+    DMZ -.->|"Planned Segmented Flow"| APP
+    APP -.->|"Planned App/Backup Flow"| DATA
+    MON -.->|"Planned Telemetry / Agent Flow"| APP

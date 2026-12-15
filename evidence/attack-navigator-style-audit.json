@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Valid Accounts",
+    "matchCount": 4,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Valid Accounts",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Valid Accounts",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      },
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Valid Accounts",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Valid Accounts",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      },
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Valid Accounts",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Valid Accounts",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      },
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Valid Accounts </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Valid Accounts",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Valid Accounts",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "External Remote Services",
+    "matchCount": 2,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "External Remote Services",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "External Remote Services",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      },
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> External Remote Services </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "External Remote Services",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "External Remote Services",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Remote System Discovery",
+    "matchCount": 1,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote System Discovery </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Remote System Discovery",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Remote System Discovery",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Remote Services",
+    "matchCount": 1,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Remote Services </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Remote Services",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Remote Services",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Data from Local System",
+    "matchCount": 1,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Data from Local System </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Data from Local System",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Data from Local System",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Exfiltration Over C2 Channel",
+    "matchCount": 0,
+    "matches": []
+  },
+  {
+    "name": "Command and Scripting Interpreter",
+    "matchCount": 0,
+    "matches": []
+  },
+  {
+    "name": "Data Encrypted for Impact",
+    "matchCount": 1,
+    "matches": [
+      {
+        "html": "<div _ngcontent-ixg-c12=\"\" class=\"cell link noselect full\"><span _ngcontent-ixg-c12=\"\" style=\"border-color: yellow; color: black;\"> Data Encrypted for Impact </span></div>",
+        "elements": [
+          {
+            "tag": "DIV",
+            "text": "Data Encrypted for Impact",
+            "className": "cell link noselect full",
+            "inlineStyle": null,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgba(0, 0, 0, 0.05)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          },
+          {
+            "tag": "SPAN",
+            "text": "Data Encrypted for Impact",
+            "className": "",
+            "inlineStyle": "border-color: yellow; color: black;",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "color": "rgb(0, 0, 0)",
+            "borderColor": "rgb(255, 255, 0)",
+            "outlineColor": "rgb(0, 0, 0)",
+            "boxShadow": "none"
+          }
+        ]
+      }
+    ]
+  }
+]

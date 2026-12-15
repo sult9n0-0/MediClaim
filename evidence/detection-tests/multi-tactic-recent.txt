@@ -1,0 +1,45 @@
+type=PATH msg=audit(12/15/2026 11:54:38.180:861) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 11:54:38.180:861) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/15/2026 11:54:38.180:861) : argc=5 a0=sudo a1=head a2=-n a3=1 a4=/etc/passwd 
+type=SYSCALL msg=audit(12/15/2026 11:54:38.180:861) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5d49397f9410 a1=0x5d49397f7200 a2=0x5d49397f4f50 a3=0x5d49397f92d0 items=2 ppid=1757 pid=1762 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=15 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=USER_ACCT msg=audit(12/15/2026 11:54:38.191:862) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct=yehwach exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=USER_CMD msg=audit(12/15/2026 11:54:38.191:863) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='cwd=/home/yehwach cmd=head -n 1 /etc/passwd exe=/usr/bin/sudo terminal=pts/0 res=success' 
+----
+type=CRED_REFR msg=audit(12/15/2026 11:54:38.193:864) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=USER_START msg=audit(12/15/2026 11:54:38.196:865) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=PROCTITLE msg=audit(12/15/2026 11:54:38.201:866) : proctitle=head -n 1 /etc/passwd 
+type=PATH msg=audit(12/15/2026 11:54:38.201:866) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 11:54:38.201:866) : item=0 name=/usr/bin/head inode=526497 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 11:54:38.201:866) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/15/2026 11:54:38.201:866) : argc=4 a0=head a1=-n a2=1 a3=/etc/passwd 
+type=SYSCALL msg=audit(12/15/2026 11:54:38.201:866) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x64b40c100b88 a1=0x64b40c10f900 a2=0x64b40c11e0a0 a3=0x64 items=2 ppid=1763 pid=1764 auid=yehwach uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=15 comm=head exe=/usr/bin/head subj=unconfined key=privileged-command 
+----
+type=USER_END msg=audit(12/15/2026 11:54:38.210:867) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=CRED_DISP msg=audit(12/15/2026 11:54:38.210:868) : pid=1762 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=PROCTITLE msg=audit(12/15/2026 11:54:38.213:869) : proctitle=sudo ausearch -ts recent -i 
+type=PATH msg=audit(12/15/2026 11:54:38.213:869) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 11:54:38.213:869) : item=0 name=/usr/bin/sudo inode=543394 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 11:54:38.213:869) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/15/2026 11:54:38.213:869) : argc=5 a0=sudo a1=ausearch a2=-ts a3=recent a4=-i 
+type=SYSCALL msg=audit(12/15/2026 11:54:38.213:869) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5d49397f8310 a1=0x5d49397f7200 a2=0x5d49397f4f50 a3=0x8 items=2 ppid=1757 pid=1765 auid=yehwach uid=yehwach gid=yehwach euid=root suid=root fsuid=root egid=yehwach sgid=yehwach fsgid=yehwach tty=pts0 ses=15 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo-execution 
+----
+type=USER_ACCT msg=audit(12/15/2026 11:54:38.225:870) : pid=1765 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct=yehwach exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=USER_CMD msg=audit(12/15/2026 11:54:38.225:871) : pid=1765 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='cwd=/home/yehwach cmd=ausearch -ts recent -i exe=/usr/bin/sudo terminal=pts/0 res=success' 
+----
+type=CRED_REFR msg=audit(12/15/2026 11:54:38.227:872) : pid=1765 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=USER_START msg=audit(12/15/2026 11:54:38.227:873) : pid=1765 uid=yehwach auid=yehwach ses=15 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct=root exe=/usr/bin/sudo hostname=? addr=? terminal=/dev/pts/0 res=success' 
+----
+type=PROCTITLE msg=audit(12/15/2026 11:54:38.230:874) : proctitle=ausearch -ts recent -i 
+type=PATH msg=audit(12/15/2026 11:54:38.230:874) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=565496 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 11:54:38.230:874) : item=0 name=/usr/sbin/ausearch inode=531595 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 11:54:38.230:874) : cwd=/home/yehwach 
+type=EXECVE msg=audit(12/15/2026 11:54:38.230:874) : argc=4 a0=ausearch a1=-ts a2=recent a3=-i 
+type=SYSCALL msg=audit(12/15/2026 11:54:38.230:874) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5d14d5660cf8 a1=0x5d14d5655900 a2=0x5d14d56640a0 a3=0x64 items=2 ppid=1767 pid=1768 auid=yehwach uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=15 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=privileged-command 

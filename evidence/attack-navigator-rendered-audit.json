@@ -1,0 +1,275 @@
+{
+  "title": "ATT&CK® Navigator",
+  "url": "https://mitre-attack.github.io/attack-navigator/v2/enterprise/",
+  "bodyText": "MITRE ATT&CK® Navigator\n?\nx\n+\nselection controls\n0\nlayer controls\ntechnique controls\nInitial Access\tExecution\tPersistence\tPrivilege Escalation\tDefense Evasion\tCredential Access\tDiscovery\tLateral Movement\tCollection\tCommand And Control\tExfiltration\tImpact\n11 items\t34 items\t62 items\t32 items\t69 items\t21 items\t23 items\t18 items\t13 items\t22 items\t9 items\t16 items\nDrive-by CompromiseExploit Public-Facing ApplicationExternal Remote ServicesHardware AdditionsReplication Through Removable MediaSpearphishing AttachmentSpearphishing LinkSpearphishing via ServiceSupply Chain CompromiseTrusted RelationshipValid Accounts\tAppleScriptCMSTPCommand-Line InterfaceCompiled HTML FileComponent Object Model and Distributed COMControl Panel ItemsDynamic Data ExchangeExecution through APIExecution through Module LoadExploitation for Client ExecutionGraphical User InterfaceInstallUtilLaunchctlLocal Job SchedulingLSASS DriverMshtaPowerShellRegsvcs/RegasmRegsvr32Rundll32Scheduled TaskScriptingService ExecutionSigned Binary Proxy ExecutionSigned Script Proxy ExecutionSourceSpace after FilenameThird-party SoftwareTrapTrusted Developer UtilitiesUser ExecutionWindows Management InstrumentationWindows Remote ManagementXSL Script Processing\t.bash_profile and .bashrcAccessibility FeaturesAccount ManipulationAppCert DLLsAppInit DLLsApplication ShimmingAuthentication PackageBITS JobsBootkitBrowser ExtensionsChange Default File AssociationComponent FirmwareComponent Object Model HijackingCreate AccountDLL Search Order HijackingDylib HijackingEmondExternal Remote ServicesFile System Permissions WeaknessHidden Files and DirectoriesHookingHypervisorImage File Execution Options InjectionKernel Modules and ExtensionsLaunch AgentLaunch DaemonLaunchctlLC_LOAD_DYLIB AdditionLocal Job SchedulingLogin ItemLogon ScriptsLSASS DriverModify Existing ServiceNetsh Helper DLLNew ServiceOffice Application StartupPath InterceptionPlist ModificationPort KnockingPort MonitorsPowerShell ProfileRc.commonRe-opened ApplicationsRedundant AccessRegistry Run Keys / Startup FolderScheduled TaskScreensaverSecurity Support ProviderServer Software ComponentService Registry Permissions WeaknessSetuid and SetgidShortcut ModificationSIP and Trust Provider HijackingStartup ItemsSystem FirmwareSystemd ServiceTime ProvidersTrapValid AccountsWeb ShellWindows Management Instrumentation Event SubscriptionWinlogon Helper DLL\tAccess Token ManipulationAccessibility FeaturesAppCert DLLsAppInit DLLsApplication ShimmingBypass User Account ControlDLL Search Order HijackingDylib HijackingElevated Execution with PromptEmondExploitation for Privilege EscalationExtra Window Memory InjectionFile System Permissions WeaknessHookingImage File Execution Options InjectionLaunch DaemonNew ServiceParent PID SpoofingPath InterceptionPlist ModificationPort MonitorsPowerShell ProfileProcess InjectionScheduled TaskService Registry Permissions WeaknessSetuid and SetgidSID-History InjectionStartup ItemsSudoSudo CachingValid AccountsWeb Shell\tAccess Token ManipulationBinary PaddingBITS JobsBypass User Account ControlClear Command HistoryCMSTPCode SigningCompile After DeliveryCompiled HTML FileComponent FirmwareComponent Object Model HijackingConnection ProxyControl Panel ItemsDCShadowDeobfuscate/Decode Files or InformationDisabling Security ToolsDLL Search Order HijackingDLL Side-LoadingExecution GuardrailsExploitation for Defense EvasionExtra Window Memory InjectionFile and Directory Permissions ModificationFile DeletionFile System Logical OffsetsGatekeeper BypassGroup Policy ModificationHidden Files and DirectoriesHidden UsersHidden WindowHISTCONTROLImage File Execution Options InjectionIndicator BlockingIndicator Removal from ToolsIndicator Removal on HostIndirect Command ExecutionInstall Root CertificateInstallUtilLaunchctlLC_MAIN HijackingMasqueradingModify RegistryMshtaNetwork Share Connection RemovalNTFS File AttributesObfuscated Files or InformationParent PID SpoofingPlist ModificationPort KnockingProcess DoppelgängingProcess HollowingProcess InjectionRedundant AccessRegsvcs/RegasmRegsvr32RootkitRundll32ScriptingSigned Binary Proxy ExecutionSigned Script Proxy ExecutionSIP and Trust Provider HijackingSoftware PackingSpace after FilenameTemplate InjectionTimestompTrusted Developer UtilitiesValid AccountsVirtualization/Sandbox EvasionWeb ServiceXSL Script Processing\tAccount ManipulationBash HistoryBrute ForceCredential DumpingCredentials from Web BrowsersCredentials in FilesCredentials in RegistryExploitation for Credential AccessForced AuthenticationHookingInput CaptureInput PromptKerberoastingKeychainLLMNR/NBT-NS Poisoning and RelayNetwork SniffingPassword Filter DLLPrivate KeysSecurityd MemorySteal Web Session CookieTwo-Factor Authentication Interception\tAccount DiscoveryApplication Window DiscoveryBrowser Bookmark DiscoveryDomain Trust DiscoveryFile and Directory DiscoveryNetwork Service ScanningNetwork Share DiscoveryNetwork SniffingPassword Policy DiscoveryPeripheral Device DiscoveryPermission Groups DiscoveryProcess DiscoveryQuery RegistryRemote System DiscoverySecurity Software DiscoverySoftware DiscoverySystem Information DiscoverySystem Network Configuration DiscoverySystem Network Connections DiscoverySystem Owner/User DiscoverySystem Service DiscoverySystem Time DiscoveryVirtualization/Sandbox Evasion\tAppleScriptApplication Deployment SoftwareComponent Object Model and Distributed COMExploitation of Remote ServicesInternal SpearphishingLogon ScriptsPass the HashPass the TicketRemote Desktop ProtocolRemote File CopyRemote ServicesReplication Through Removable MediaShared WebrootSSH HijackingTaint Shared ContentThird-party SoftwareWindows Admin SharesWindows Remote Management\tAudio CaptureAutomated CollectionClipboard DataData from Information RepositoriesData from Local SystemData from Network Shared DriveData from Removable MediaData StagedEmail CollectionInput CaptureMan in the BrowserScreen CaptureVideo Capture\tCommonly Used PortCommunication Through Removable MediaConnection ProxyCustom Command and Control ProtocolCustom Cryptographic ProtocolData EncodingData ObfuscationDomain FrontingDomain Generation AlgorithmsFallback ChannelsMulti-hop ProxyMulti-Stage ChannelsMultiband CommunicationMultilayer EncryptionPort KnockingRemote Access ToolsRemote File CopyStandard Application Layer ProtocolStandard Cryptographic ProtocolStandard Non-Application Layer ProtocolUncommonly Used PortWeb Service\tAutomated ExfiltrationData CompressedData EncryptedData Transfer Size LimitsExfiltration Over Alternative ProtocolExfiltration Over Command and Control ChannelExfiltration Over Other Network MediumExfiltration Over Physical MediumScheduled Transfer\tAccount Access RemovalData DestructionData Encrypted for ImpactDefacementDisk Content WipeDisk Structure WipeEndpoint Denial of ServiceFirmware CorruptionInhibit System RecoveryNetwork Denial of ServiceResource HijackingRuntime Data ManipulationService StopStored Data ManipulationSystem Shutdown/RebootTransmitted Data Manipulation\nlegend\nMITRE ATT&CK® Navigator v2.3.2",
+  "techniqueIds": [],
+  "tactics": [
+    {
+      "text": "Initial Access",
+      "x": 34,
+      "y": 111,
+      "width": 143,
+      "height": 26
+    },
+    {
+      "text": "Initial Access",
+      "x": 35,
+      "y": 111,
+      "width": 141,
+      "height": 26
+    },
+    {
+      "text": "Execution",
+      "x": 177,
+      "y": 111,
+      "width": 156,
+      "height": 26
+    },
+    {
+      "text": "Execution",
+      "x": 178,
+      "y": 111,
+      "width": 154,
+      "height": 26
+    },
+    {
+      "text": "Persistence",
+      "x": 333,
+      "y": 111,
+      "width": 152,
+      "height": 26
+    },
+    {
+      "text": "Persistence",
+      "x": 334,
+      "y": 111,
+      "width": 150,
+      "height": 26
+    },
+    {
+      "text": "Privilege Escalation",
+      "x": 485,
+      "y": 111,
+      "width": 138,
+      "height": 26
+    },
+    {
+      "text": "Privilege Escalation",
+      "x": 486,
+      "y": 111,
+      "width": 136,
+      "height": 26
+    },
+    {
+      "text": "Defense Evasion",
+      "x": 623,
+      "y": 111,
+      "width": 188,
+      "height": 26
+    },
+    {
+      "text": "Defense Evasion",
+      "x": 624,
+      "y": 111,
+      "width": 186,
+      "height": 26
+    },
+    {
+      "text": "Credential Access",
+      "x": 811,
+      "y": 111,
+      "width": 146,
+      "height": 26
+    },
+    {
+      "text": "Credential Access",
+      "x": 812,
+      "y": 111,
+      "width": 144,
+      "height": 26
+    },
+    {
+      "text": "Discovery",
+      "x": 957,
+      "y": 111,
+      "width": 188,
+      "height": 26
+    },
+    {
+      "text": "Discovery",
+      "x": 958,
+      "y": 111,
+      "width": 186,
+      "height": 26
+    },
+    {
+      "text": "Lateral Movement",
+      "x": 1145,
+      "y": 111,
+      "width": 143,
+      "height": 26
+    },
+    {
+      "text": "Lateral Movement",
+      "x": 1146,
+      "y": 111,
+      "width": 141,
+      "height": 26
+    },
+    {
+      "text": "Collection",
+      "x": 1288,
+      "y": 111,
+      "width": 133,
+      "height": 26
+    },
+    {
+      "text": "Collection",
+      "x": 1289,
+      "y": 111,
+      "width": 131,
+      "height": 26
+    },
+    {
+      "text": "Command And Control",
+      "x": 1421,
+      "y": 111,
+      "width": 152,
+      "height": 26
+    },
+    {
+      "text": "Command And Control",
+      "x": 1422,
+      "y": 111,
+      "width": 150,
+      "height": 26
+    },
+    {
+      "text": "Exfiltration",
+      "x": 1573,
+      "y": 111,
+      "width": 134,
+      "height": 26
+    },
+    {
+      "text": "Exfiltration",
+      "x": 1574,
+      "y": 111,
+      "width": 132,
+      "height": 26
+    },
+    {
+      "text": "Impact",
+      "x": 1707,
+      "y": 111,
+      "width": 164,
+      "height": 26
+    },
+    {
+      "text": "Impact",
+      "x": 1708,
+      "y": 111,
+      "width": 162,
+      "height": 26
+    }
+  ],
+  "controls": [
+    {
+      "tag": "A",
+      "text": "MITRE ATT&CK® Navigator",
+      "ariaLabel": null,
+      "title": null,
+      "expanded": null
+    }
+  ],
+  "styles": [
+    {
+      "tag": "DIV",
+      "text": "?",
+      "className": "helpButton",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "x": 1882,
+      "y": 0,
+      "width": 23,
+      "height": 23
+    },
+    {
+      "tag": "LI",
+      "text": "x",
+      "className": "active",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(85, 85, 85)",
+      "x": 23,
+      "y": 22,
+      "width": 93,
+      "height": 45
+    },
+    {
+      "tag": "DIV",
+      "text": "selection controls\n0\nlayer controls\ntechnique controls",
+      "className": "controlsContainer",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(0, 0, 0)",
+      "x": 23,
+      "y": 67,
+      "width": 1859,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "selection controls",
+      "className": "section-label",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(85, 85, 85)",
+      "x": 1197,
+      "y": 54,
+      "width": 94,
+      "height": 14
+    },
+    {
+      "tag": "DIV",
+      "text": "layer controls",
+      "className": "section-label",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(85, 85, 85)",
+      "x": 1356,
+      "y": 54,
+      "width": 75,
+      "height": 14
+    },
+    {
+      "tag": "DIV",
+      "text": "technique controls",
+      "className": "section-label",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(85, 85, 85)",
+      "x": 1690,
+      "y": 54,
+      "width": 99,
+      "height": 14
+    },
+    {
+      "tag": "DIV",
+      "text": "",
+      "className": "tooltip noselect",
+      "backgroundColor": "rgba(80, 80, 80, 0.75)",
+      "color": "rgb(255, 255, 255)",
+      "x": -10000,
+      "y": 353,
+      "width": 12,
+      "height": 12
+    },
+    {
+      "tag": "DIV",
+      "text": "legend",
+      "className": "legendBar",
+      "backgroundColor": "rgb(221, 221, 221)",
+      "color": "rgb(0, 0, 0)",
+      "x": 1605,
+      "y": 1050,
+      "width": 300,
+      "height": 30
+    }
+  ]
+}
