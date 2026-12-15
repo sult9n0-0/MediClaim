@@ -38,3 +38,5 @@ lab/iso/SHA256SUMS
 node_modules/
 playwright-report/
 test-results/
+
+.piccheck-chrome-profile/
