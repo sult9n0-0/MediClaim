@@ -15,8 +15,8 @@
 ## 3. One-Page Contribution Statement
 | Member / Role | Assigned Tasks | Effort % | Signature & Date |
 | :--- | :--- | :---: | :--- |
-| Sulthan (Lead / Lab & Report Assembly) | Single-VM setup, auditd/restic/encryption runs, ATT&CK/DFD/report & bundle assembly | 100% (or split across team) | ________________________ |
-| [Optional Co-Member] | [Assigned sections/reviews] | [__%] | ________________________ |
+| Sulthan (Solo Lead / Lab, Detections, Recovery & Report Assembly) | Single-VM setup (mediserver), auditd/nftables/restic/MFA testing, ATT&CK/DFD/IR/risk/report & bundle assembly | 100% | Signed: Sulthan (2026-12-15) |
 
 ## 4. Rehearsal & Evidence Path Verification
-- Verified paths checked against repository tree and MediClaim-Evidence-Bundle.zip prior to presentation rehearsal.
+- Verified paths on disk (2026-12-15): report/mediclaim-master-report-draft.md (30,505 B), report/presentation-demo-and-contribution.md (2,242 B), rules/part-b3-detection-rule-specs.md (3,631 B), diagrams/mediclaim-dfd.png (87,085 B), evidence/attack-navigator-layer.png (296,277 B), and MediClaim-Evidence-Bundle.zip (412,985 B).
+
