@@ -40,3 +40,6 @@ playwright-report/
 test-results/
 
 .piccheck-chrome-profile/
+
+submission-staging/
+MediClaim-Evidence-Bundle.zip
