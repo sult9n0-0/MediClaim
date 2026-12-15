@@ -359,6 +359,12 @@ Single-VM Ubuntu 24.04 lab (mediserver, 4096 MB RAM on ~7.79 GB host) with local
 
 
 
+## Verified Lab Telemetry Summary
+
+- **Host and Prototype Spec:** Single-VM Ubuntu 24.04.5 LTS prototype (mediserver; 4096 MB RAM, 2 vCPUs, 60 GB disk) on an ~7.79 GB RAM host.
+- **Part B (auditd Telemetry):** Five rule keys (identity, ssh-config, privilege-config, sudo-execution, security-tools) with captured logs in evidence/detection-tests/ (sudo-test-recent.txt, sshd-read-recent.txt, multi-tactic-recent.txt, recent-interpreted.txt, sudo-l-window.txt).
+- **Part D (Backup, Restore, and Impact Simulation):** restic snapshot f122eb59 (550 files, 243.676 KiB added, 115.547 KiB stored, 0:57 duration) with SHA-256 restore verification, plus a reversible 100-file synthetic encryption simulation (2026-12-15T13:31:56.673044+00:00 to 2026-12-15T13:31:56.688257+00:00, ~15.2 ms elapsed).
+
 ## Conclusion and References
 
 ### Conclusion
@@ -491,6 +497,7 @@ Do not represent the prototype as a production-ready healthcare security deploym
 Six auditd evidence files currently exist under evidence/auditd/.
 
 They demonstrate endpoint audit configuration and sudo execution telemetry. They do not demonstrate Wazuh detection, Atomic Red Team coverage, MFA enforcement, network segmentation, or backup recovery.
+
 
 
 
